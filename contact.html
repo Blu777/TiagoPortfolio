@@ -3,315 +3,211 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Contacto - Tiago Natale</title>
+    <title>Contacto — Tiago Natale</title>
     <meta
       name="description"
-      content="Contacta a Tiago Natale para servicios de mezcla y mastering en Buenos Aires."
-    />
-    <meta
-      name="keywords"
-      content="Contacto, Tiago Natale, Mezcla, Mastering, Productor, Buenos Aires"
+      content="Contactá a Tiago Natale para servicios de mezcla, mastering y producción musical en Buenos Aires y remoto."
     />
     <meta name="robots" content="max-image-preview:large" />
-    <link rel="icon" href="Fotos/Logo.png" />
-    <script
-      async
-      src="https://www.googletagmanager.com/gtag/js?id=UA-110296430-1"
-    ></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag() {
-        dataLayer.push(arguments);
-      }
-      gtag("js", new Date());
-      gtag("config", "UA-110296430-1");
-    </script>
+    <link rel="canonical" href="https://tiagonatale.com/contact.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_AR" />
+    <meta property="og:url" content="https://tiagonatale.com/contact.html" />
+    <meta property="og:title" content="Contacto — Tiago Natale" />
+    <meta
+      property="og:description"
+      content="Contactá a Tiago Natale para servicios de mezcla, mastering y producción musical en Buenos Aires y remoto."
+    />
+    <meta property="og:image" content="https://tiagonatale.com/assets/img/og-image.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Contacto — Tiago Natale" />
+    <meta
+      name="twitter:description"
+      content="Contactá a Tiago Natale para servicios de mezcla, mastering y producción musical en Buenos Aires y remoto."
+    />
+    <meta name="twitter:image" content="https://tiagonatale.com/assets/img/og-image.jpg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/img/apple-touch-icon.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap"
       rel="stylesheet"
     />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
-    />
-    <link rel="stylesheet" href="CSS/hitchcock_style.css" />
-    <link rel="stylesheet" href="CSS/studio.css" />
-    <style>
-      .contact-grid {
-        display: grid;
-        grid-template-columns: repeat(3, 1fr);
-        gap: 24px;
-        margin-top: 16px;
-      }
-      .contact-card {
-        background: var(--card-bg);
-        border: 1px solid var(--border);
-        border-radius: var(--radius);
-        padding: 32px 24px;
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        gap: 14px;
-        text-align: center;
-        transition:
-          border-color var(--t),
-          box-shadow var(--t);
-      }
-      .contact-card:hover {
-        border-color: var(--border-light);
-        box-shadow: 0 8px 32px rgba(0, 0, 0, 0.6);
-      }
-      .contact-icon {
-        width: 52px;
-        height: 52px;
-        border-radius: 50%;
-        background: var(--accent-dim);
-        border: 1px solid rgba(255, 107, 43, 0.25);
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        font-size: 20px;
-        color: var(--accent);
-      }
-      .contact-label {
-        font-family: var(--font);
-        font-size: 10px;
-        font-weight: 600;
-        color: var(--accent);
-        letter-spacing: 0.2em;
-        text-transform: uppercase;
-        margin: 0;
-      }
-      .contact-value {
-        font-family: var(--font);
-        font-size: 14px;
-        color: var(--text-sec);
-        margin: 0;
-        line-height: 1.5;
-      }
-      .contact-value a {
-        color: var(--text-sec);
-        text-decoration: none;
-        transition: color var(--t);
-      }
-      .contact-value a:hover {
-        color: var(--accent);
-      }
-      .social-row {
-        display: flex;
-        gap: 14px;
-        justify-content: center;
-      }
-      .social-link {
-        width: 40px;
-        height: 40px;
-        border-radius: 50%;
-        border: 1px solid var(--border-light);
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        color: var(--text-sec);
-        text-decoration: none;
-        font-size: 16px;
-        transition:
-          color var(--t),
-          border-color var(--t),
-          background var(--t);
-      }
-      .social-link:hover {
-        color: var(--accent);
-        border-color: var(--accent);
-        background: var(--accent-dim);
-      }
-      @media (max-width: 680px) {
-        .contact-grid {
-          grid-template-columns: 1fr;
-          gap: 14px;
-        }
-      }
-    </style>
+    <link rel="stylesheet" href="CSS/studio.css?v=202612" />
   </head>
-  <body class="page-template-default page page-id-20">
-    <a class="skip-link button" href="#site-content">Skip to the content</a>
+  <body>
+    <a class="skip-link" href="#site-content">Saltar al contenido</a>
 
-    <div class="navigation">
+    <!-- ===== NAVIGATION ===== -->
+    <nav class="navigation" aria-label="Navegación principal">
       <div class="section-inner">
         <ul class="main-menu">
-          <li class="menu-item menu-item-has-children menu-item-84">
-            <a href="https://blu777.github.io/TiagoPortfolio/">PORTFOLIO</a>
+          <li class="menu-item menu-item-has-children">
+            <a href="index.html">Portfolio</a>
             <ul class="sub-menu">
-              <li class="menu-item">
-                <a
-                  href="https://open.spotify.com/playlist/5LLIXiSu3F6cVgaXR2CfM4"
-                  target="_blank"
-                  rel="noopener"
-                  >Playlist de mezcla - Spotify</a
-                >
-              </li>
-              <li class="menu-item">
-                <a
-                  href="https://open.spotify.com/playlist/1IJ1SBHXU4YS4N6JmZVWin"
-                  target="_blank"
-                  rel="noopener"
-                  >Playlist de mastering - Spotify</a
-                >
-              </li>
-              <li class="menu-item">
-                <a
-                  href="https://tidal.com/browse/playlist/06d7183f-0f06-42a3-aa20-041af35179c0"
-                  target="_blank"
-                  rel="noopener"
-                  >Playlist de mezcla - Tidal</a
-                >
-              </li>
-              <li class="menu-item">
-                <a
-                  href="https://tidal.com/browse/playlist/bbe3088e-02bf-4907-a4b3-311e3da4319e"
-                  target="_blank"
-                  rel="noopener"
-                  >Playlist de mastering - Tidal</a
-                >
-              </li>
+              <li><a href="https://open.spotify.com/playlist/5LLIXiSu3F6cVgaXR2CfM4" target="_blank" rel="noopener noreferrer">Playlist de mezcla — Spotify</a></li>
+              <li><a href="https://open.spotify.com/playlist/1IJ1SBHXU4YS4N6JmZVWin" target="_blank" rel="noopener noreferrer">Playlist de mastering — Spotify</a></li>
+              <li><a href="https://tidal.com/browse/playlist/06d7183f-0f06-42a3-aa20-041af35179c0" target="_blank" rel="noopener noreferrer">Playlist de mezcla — Tidal</a></li>
+              <li><a href="https://tidal.com/browse/playlist/bbe3088e-02bf-4907-a4b3-311e3da4319e" target="_blank" rel="noopener noreferrer">Playlist de mastering — Tidal</a></li>
             </ul>
           </li>
-          <li class="menu-item current-menu-item menu-item-38">
-            <a href="contact.html" aria-current="page">Contacto</a>
-          </li>
+          <li><a href="index.html#servicios">Servicios</a></li>
+          <li class="current-menu-item"><a href="contact.html" aria-current="page">Contacto</a></li>
         </ul>
       </div>
       <button
         type="button"
         class="nav-toggle"
-        aria-label="Abrir menu de navegacion"
+        aria-label="Abrir menú de navegación"
+        aria-expanded="false"
+        aria-controls="mobile-nav"
       >
-        <div class="bars">
+        <div class="bars" aria-hidden="true">
           <div class="bar"></div>
           <div class="bar"></div>
           <div class="bar"></div>
         </div>
       </button>
-      <div class="mobile-navigation">
+      <div class="mobile-navigation" id="mobile-nav">
         <ul class="mobile-menu">
-          <li class="menu-item menu-item-has-children">
-            <a href="https://blu777.github.io/TiagoPortfolio/">PORTFOLIO</a>
+          <li>
+            <a href="index.html">Portfolio</a>
             <ul class="sub-menu">
-              <li class="menu-item">
-                <a
-                  href="https://open.spotify.com/playlist/5LLIXiSu3F6cVgaXR2CfM4"
-                  target="_blank"
-                  rel="noopener"
-                  >Playlist de mezcla - Spotify</a
-                >
-              </li>
-              <li class="menu-item">
-                <a
-                  href="https://open.spotify.com/playlist/1IJ1SBHXU4YS4N6JmZVWin"
-                  target="_blank"
-                  rel="noopener"
-                  >Playlist de mastering - Spotify</a
-                >
-              </li>
-              <li class="menu-item">
-                <a
-                  href="https://tidal.com/browse/playlist/06d7183f-0f06-42a3-aa20-041af35179c0"
-                  target="_blank"
-                  rel="noopener"
-                  >Playlist de mezcla - Tidal</a
-                >
-              </li>
-              <li class="menu-item">
-                <a
-                  href="https://tidal.com/browse/playlist/bbe3088e-02bf-4907-a4b3-311e3da4319e"
-                  target="_blank"
-                  rel="noopener"
-                  >Playlist de mastering - Tidal</a
-                >
-              </li>
+              <li><a href="https://open.spotify.com/playlist/5LLIXiSu3F6cVgaXR2CfM4" target="_blank" rel="noopener noreferrer">Playlist de mezcla — Spotify</a></li>
+              <li><a href="https://open.spotify.com/playlist/1IJ1SBHXU4YS4N6JmZVWin" target="_blank" rel="noopener noreferrer">Playlist de mastering — Spotify</a></li>
+              <li><a href="https://tidal.com/browse/playlist/06d7183f-0f06-42a3-aa20-041af35179c0" target="_blank" rel="noopener noreferrer">Playlist de mezcla — Tidal</a></li>
+              <li><a href="https://tidal.com/browse/playlist/bbe3088e-02bf-4907-a4b3-311e3da4319e" target="_blank" rel="noopener noreferrer">Playlist de mastering — Tidal</a></li>
             </ul>
           </li>
-          <li class="menu-item current-menu-item">
-            <a href="contact.html" aria-current="page">Contacto</a>
-          </li>
+          <li><a href="index.html#servicios">Servicios</a></li>
+          <li class="current-menu-item"><a href="contact.html" aria-current="page">Contacto</a></li>
         </ul>
       </div>
-    </div>
+    </nav>
 
-    <div
-      class="header-image"
-      style="background-image: url(&quot;Fotos/Fondo.jpg&quot;)"
-    ></div>
-    <div class="header section-inner">
-      <h1 class="blog-title">
-        <a href="https://blu777.github.io/TiagoPortfolio/" rel="home"
-          >Tiago Natale</a
-        >
-      </h1>
-      <div class="blog-description"><p>Mezcla &bull; Productor</p></div>
-    </div>
+    <!-- ===== HEADER ===== -->
+    <header class="header section-inner">
+      <p class="blog-title">
+        <a href="index.html" rel="home">Tiago Natale</a>
+      </p>
+      <div class="blog-description"><p>Mezcla &bull; Mastering &bull; Producción</p></div>
+    </header>
 
+    <!-- ===== MAIN ===== -->
     <main id="site-content">
       <div class="content section-inner">
         <div class="section-label">
-          <h2>Contacto</h2>
+          <h1>Contacto</h1>
           <div class="section-label-line"></div>
         </div>
 
         <div class="contact-grid">
           <div class="contact-card">
-            <div class="contact-icon"><i class="fas fa-location-dot"></i></div>
-            <p class="contact-label">Ubicacion</p>
+            <div class="contact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <p class="contact-label">Ubicación</p>
             <p class="contact-value">
-              Recoleta, Ciudad Autonoma de<br />Buenos Aires, Argentina
+              Recoleta, Ciudad Autónoma de<br />Buenos Aires, Argentina &bull; Remoto
             </p>
           </div>
 
           <div class="contact-card">
-            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+            <div class="contact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            </div>
             <p class="contact-label">E-mail</p>
             <p class="contact-value">
               <a href="mailto:ogait2003@gmail.com">ogait2003@gmail.com</a>
             </p>
+            <button type="button" id="copy-email-btn" class="copy-email-btn" data-email="ogait2003@gmail.com">
+              <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
+              <span>Copiar email</span>
+            </button>
           </div>
 
           <div class="contact-card">
-            <div class="contact-icon"><i class="fas fa-share-nodes"></i></div>
+            <div class="contact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+            </div>
             <p class="contact-label">Redes</p>
             <div class="social-row">
-              <a
-                href="https://twitter.com/TiagoNatale"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="social-link"
-                title="Twitter / X"
-              >
-                <i class="fab fa-x-twitter"></i>
-              </a>
               <a
                 href="https://www.instagram.com/tiagonatale_/"
                 target="_blank"
                 rel="noopener noreferrer"
                 class="social-link"
                 title="Instagram"
+                aria-label="Instagram de Tiago Natale"
               >
-                <i class="fab fa-instagram"></i>
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+              </a>
+              <a
+                href="https://twitter.com/TiagoNatale"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-link"
+                title="X / Twitter"
+                aria-label="X / Twitter de Tiago Natale"
+              >
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
               </a>
             </div>
           </div>
         </div>
+
+        <!-- ===== CONSULTATION FORM ===== -->
+        <section class="contact-form-wrap" aria-labelledby="form-heading">
+          <h2 id="form-heading">Contame sobre tu proyecto</h2>
+          <p class="contact-form-intro">Completá estos datos para recibir presupuesto y disponibilidad.</p>
+          <form id="contact-form">
+            <div class="form-grid">
+              <div class="form-field">
+                <label for="f-name">Nombre / Artista o Banda</label>
+                <input id="f-name" name="name" type="text" required placeholder="Ej. Lucas / Los Andes" />
+              </div>
+              <div class="form-field">
+                <label for="f-email">Tu email</label>
+                <input id="f-email" name="email" type="email" required placeholder="tu@email.com" />
+              </div>
+              <div class="form-field">
+                <label for="f-service">Servicio</label>
+                <select id="f-service" name="service">
+                  <option value="Mix & Master">Mix &amp; Master</option>
+                  <option value="Mezcla">Solo Mezcla</option>
+                  <option value="Mastering">Solo Mastering</option>
+                  <option value="Producción musical">Producción musical</option>
+                  <option value="Mezcla de show en vivo">Mezcla de show en vivo / TV</option>
+                </select>
+              </div>
+              <div class="form-field">
+                <label for="f-tracks">Cantidad de temas</label>
+                <input id="f-tracks" name="tracks" type="text" placeholder="Ej. 1 single, EP de 4 temas..." />
+              </div>
+              <div class="form-field full">
+                <label for="f-demo">Link a maqueta o referencia (opcional)</label>
+                <input id="f-demo" name="demo" type="url" placeholder="https://drive.google.com/... o Spotify" />
+              </div>
+              <div class="form-field full">
+                <label for="f-message">Detalles del proyecto</label>
+                <textarea id="f-message" name="message" required placeholder="Género, fecha estimada de lanzamiento, referencias de sonido..."></textarea>
+              </div>
+            </div>
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary">Enviar consulta</button>
+              <p id="form-status" class="form-status" role="status" hidden></p>
+            </div>
+          </form>
+        </section>
       </div>
     </main>
 
-    <div class="credits section-inner">
-      <p>
-        &copy; 2026
-        <a href="https://blu777.github.io/TiagoPortfolio/">Tiago Natale</a>
-      </p>
-    </div>
-    <script src="JS/jquery-core.js"></script>
-    <script src="JS/flexslider.js"></script>
-    <script src="JS/doubletaptogo.js"></script>
-    <script src="JS/global.js"></script>
+    <!-- ===== FOOTER ===== -->
+    <footer class="credits section-inner">
+      <p>&copy; 2026 <a href="index.html">Tiago Natale</a> &bull; Buenos Aires, Argentina</p>
+    </footer>
+
+    <script src="JS/app.js?v=202612" defer></script>
   </body>
 </html>
